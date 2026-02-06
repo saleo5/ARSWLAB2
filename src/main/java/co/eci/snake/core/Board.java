@@ -5,16 +5,18 @@ import java.util.HashSet;
 import java.util.Map;
 import java.util.Objects;
 import java.util.Set;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.CopyOnWriteArraySet;
 import java.util.concurrent.ThreadLocalRandom;
 
 public final class Board {
   private final int width;
   private final int height;
 
-  private final Set<Position> mice = new HashSet<>();
-  private final Set<Position> obstacles = new HashSet<>();
-  private final Set<Position> turbo = new HashSet<>();
-  private final Map<Position, Position> teleports = new HashMap<>();
+  private final Set<Position> mice = new CopyOnWriteArraySet<>();
+  private final Set<Position> obstacles = new CopyOnWriteArraySet<>();
+  private final Set<Position> turbo = new CopyOnWriteArraySet<>();
+  private final Map<Position, Position> teleports = new ConcurrentHashMap<>();
 
   public enum MoveResult { MOVED, ATE_MOUSE, HIT_OBSTACLE, ATE_TURBO, TELEPORTED }
 

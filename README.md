@@ -1,6 +1,8 @@
 # Snake Race — ARSW Lab #2 (Java 21, Virtual Threads)
 
 **Escuela Colombiana de Ingeniería – Arquitecturas de Software**  
+**Samuel Leonardo Albarracin Vergara**
+**ARSW**
 Laboratorio de programación concurrente: condiciones de carrera, sincronización y colecciones seguras.
 
 ---
@@ -76,7 +78,7 @@ co.eci.snake
 - **Identifica** y documenta en **`el reporte de laboratorio`**:
   - Posibles **condiciones de carrera**.
   - **Colecciones** o estructuras **no seguras** en contexto concurrente.
-  - Ocurrencias de **espera activa** (busy-wait) o de sincronización innecesaria.
+  - Ocurrencias de **espera activa** (busy-wait) o de sincronización innecesaria.  
 
 ### 2) Correcciones mínimas y regiones críticas
 
